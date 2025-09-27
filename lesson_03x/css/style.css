@@ -1,0 +1,35 @@
+@import url("reset.css");
+h2{
+    color: #4b5e07;
+}
+h3 {
+    color: #b91a1a;
+}
+.list{
+    color: #8c6be7;
+}
+.title {
+    color: #552d7a;
+}
+.fa {
+color: #165c3b;
+}
+.da {
+    color: #a6dd4d;
+}
+.wa {
+    color: #3f1414;
+}.ha {
+    color: #be4343;
+}.ra {
+    color: #2e8a54;
+}
+.sa {
+    color: #05b1a8;
+}
+.va {
+    color: #246ddb;
+}
+span {
+    color: #5499b9;
+}
